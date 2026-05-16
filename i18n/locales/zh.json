@@ -1,0 +1,8 @@
+{
+  "dashboardTitle": "AI 控制台",
+  "dashboardDescription": "快速访问会话、任务和模型设置，支持多语言和主题切换。",
+  "chatTitle": "对话",
+  "tasksTitle": "任务",
+  "modelsTitle": "模型",
+  "settingsTitle": "设置"
+}
